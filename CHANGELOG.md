@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.0] - 2026-12-06
+
+- Mở rộng tương thích nhà mạng.
+- Nâng cấp bảo mật.
+
 ## [1.1.0] - 2026-10-13
 
 - Bổ sung enum `MobileIdScope` (`PHONE_VERIFY`, `PHONE`, `MOBILE_ID`) và các overload xác thực đa scope.

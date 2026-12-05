@@ -21,7 +21,7 @@ Yêu cầu: minSdk 21, Java 11.
 
    ```gradle
    dependencies {
-       implementation "com.github.WiinventDevTeam:mobileid-android-sdk:1.1.0"
+       implementation "com.github.WiinventDevTeam:mobileid-android-sdk:1.2.0"
    }
    ```
 
